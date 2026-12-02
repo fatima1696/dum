@@ -1,0 +1,428 @@
+{
+  "meta": {
+    "id": "stockbridge-damper",
+    "title": "Why some power lines carry dumbbells",
+    "family": "diorama",
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "durationSec": 50,
+    "plaque": "",
+    "tailSec": 0.4
+  },
+  "accents": [],
+  "sentences": [
+    "Some power lines have heavy dumbbells hanging on them.",
+    "They are not decoration.",
+    "A steady, gentle wind blows across a cable.",
+    "Air swirls off its back, first on one side, then the other.",
+    "Each swirl gives the cable a tiny push.",
+    "The cable starts to shake.",
+    "The movement is small, often less than the width of the cable.",
+    "But it repeats millions of times.",
+    "Slowly, the strands crack, mostly near the towers.",
+    "Engineers tried clamping weights tight to the line.",
+    "They did almost nothing.",
+    "So how can a weight stop a vibration?",
+    "In the 1920s, George Stockbridge hung the weights on a short, flexible cable instead.",
+    "When the line shakes, the weights swing out of step with it.",
+    "That pushes back against the shaking.",
+    "The bending cable also turns the motion into heat.",
+    "This device is called a Stockbridge damper.",
+    "Next time you pass a power line, look for the dumbbells."
+  ],
+  "sentenceTimes": [
+    0,
+    2.98,
+    4.3,
+    6.95,
+    10.93,
+    13.58,
+    15.23,
+    19.21,
+    21.19,
+    23.84,
+    26.49,
+    27.81,
+    30.46,
+    35.1,
+    39.07,
+    41.06,
+    44.04,
+    46.36,
+    50
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "component": "StockHook",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wind",
+      "component": "StockWind",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        2,
+        5
+      ],
+      "xf": 0.35
+    },
+    {
+      "id": "small",
+      "component": "StockSmall",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        6,
+        7
+      ],
+      "xf": 0.35
+    },
+    {
+      "id": "crack",
+      "component": "StockCrack",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        8,
+        8
+      ],
+      "xf": 0.3
+    },
+    {
+      "id": "clamped",
+      "component": "StockClamped",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        9,
+        10
+      ],
+      "xf": 0.35
+    },
+    {
+      "id": "question",
+      "component": "StockQuestion",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        11,
+        11
+      ],
+      "xf": 0.3
+    },
+    {
+      "id": "damper",
+      "component": "StockDamper",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        12,
+        16
+      ],
+      "xf": 0.35
+    },
+    {
+      "id": "today",
+      "component": "StockToday",
+      "from": 0,
+      "to": 0,
+      "sentences": [
+        17,
+        17
+      ],
+      "xf": 0.35
+    }
+  ],
+  "overlays": [
+    {
+      "type": "pill",
+      "from": 0,
+      "to": 0,
+      "sentence": 2,
+      "offset": 0.3,
+      "x": 0.5,
+      "y": 0.2,
+      "text": "Slow motion",
+      "tone": "coral"
+    },
+    {
+      "type": "pill",
+      "from": 0,
+      "to": 0,
+      "sentence": 3,
+      "offset": 0.2,
+      "x": 0.5,
+      "y": 0.27,
+      "text": "Vortex shedding",
+      "tone": "blue"
+    },
+    {
+      "type": "counter",
+      "from": 0,
+      "to": 0,
+      "sentence": 7,
+      "x": 0.5,
+      "y": 0.17,
+      "label": "Vibration cycles",
+      "fromValue": 0,
+      "toValue": 3000000
+    },
+    {
+      "type": "pill",
+      "from": 0,
+      "to": 0,
+      "sentence": 15,
+      "offset": 0.4,
+      "x": 0.5,
+      "y": 0.2,
+      "text": "Heat",
+      "tone": "orange"
+    },
+    {
+      "type": "pill",
+      "from": 0,
+      "to": 0,
+      "sentence": 16,
+      "offset": 0.2,
+      "x": 0.5,
+      "y": 0.2,
+      "text": "Stockbridge damper",
+      "tone": "gold"
+    }
+  ],
+  "chunks": [
+    {
+      "text": "Some power lines have",
+      "start": 0,
+      "end": 1.24
+    },
+    {
+      "text": "heavy dumbbells hanging on",
+      "start": 1.24,
+      "end": 2.49
+    },
+    {
+      "text": "them.",
+      "start": 2.49,
+      "end": 2.8
+    },
+    {
+      "text": "They are not decoration.",
+      "start": 2.98,
+      "end": 4.22
+    },
+    {
+      "text": "A steady,",
+      "start": 4.3,
+      "end": 4.92
+    },
+    {
+      "text": "gentle wind blows across",
+      "start": 4.92,
+      "end": 6.17
+    },
+    {
+      "text": "a cable.",
+      "start": 6.17,
+      "end": 6.79
+    },
+    {
+      "text": "Air swirls off its",
+      "start": 6.95,
+      "end": 8.2
+    },
+    {
+      "text": "back,",
+      "start": 8.2,
+      "end": 8.51
+    },
+    {
+      "text": "first on one side,",
+      "start": 8.51,
+      "end": 9.76
+    },
+    {
+      "text": "then the other.",
+      "start": 9.76,
+      "end": 10.69
+    },
+    {
+      "text": "Each swirl gives the",
+      "start": 10.93,
+      "end": 12.18
+    },
+    {
+      "text": "cable a tiny push.",
+      "start": 12.18,
+      "end": 13.42
+    },
+    {
+      "text": "The cable starts to",
+      "start": 13.58,
+      "end": 14.82
+    },
+    {
+      "text": "shake.",
+      "start": 14.82,
+      "end": 15.13
+    },
+    {
+      "text": "The movement is small,",
+      "start": 15.23,
+      "end": 16.48
+    },
+    {
+      "text": "often less than the",
+      "start": 16.48,
+      "end": 17.72
+    },
+    {
+      "text": "width of the cable.",
+      "start": 17.72,
+      "end": 18.97
+    },
+    {
+      "text": "But it repeats millions",
+      "start": 19.21,
+      "end": 20.45
+    },
+    {
+      "text": "of times.",
+      "start": 20.45,
+      "end": 21.07
+    },
+    {
+      "text": "Slowly,",
+      "start": 21.19,
+      "end": 21.5
+    },
+    {
+      "text": "the strands crack,",
+      "start": 21.5,
+      "end": 22.44
+    },
+    {
+      "text": "mostly near the towers.",
+      "start": 22.44,
+      "end": 23.68
+    },
+    {
+      "text": "Engineers tried clamping weights",
+      "start": 23.84,
+      "end": 25.09
+    },
+    {
+      "text": "tight to the line.",
+      "start": 25.09,
+      "end": 26.33
+    },
+    {
+      "text": "They did almost nothing.",
+      "start": 26.49,
+      "end": 27.73
+    },
+    {
+      "text": "So how can a",
+      "start": 27.81,
+      "end": 29.06
+    },
+    {
+      "text": "weight stop a vibration?",
+      "start": 29.06,
+      "end": 30.3
+    },
+    {
+      "text": "In the 1920s,",
+      "start": 30.46,
+      "end": 31.39
+    },
+    {
+      "text": "George Stockbridge hung the",
+      "start": 31.39,
+      "end": 32.64
+    },
+    {
+      "text": "weights on a short,",
+      "start": 32.64,
+      "end": 33.89
+    },
+    {
+      "text": "flexible cable instead.",
+      "start": 33.89,
+      "end": 34.82
+    },
+    {
+      "text": "When the line shakes,",
+      "start": 35.1,
+      "end": 36.34
+    },
+    {
+      "text": "the weights swing out",
+      "start": 36.34,
+      "end": 37.59
+    },
+    {
+      "text": "of step with it.",
+      "start": 37.59,
+      "end": 38.83
+    },
+    {
+      "text": "That pushes back against",
+      "start": 39.07,
+      "end": 40.32
+    },
+    {
+      "text": "the shaking.",
+      "start": 40.32,
+      "end": 40.94
+    },
+    {
+      "text": "The bending cable also",
+      "start": 41.06,
+      "end": 42.3
+    },
+    {
+      "text": "turns the motion into",
+      "start": 42.3,
+      "end": 43.55
+    },
+    {
+      "text": "heat.",
+      "start": 43.55,
+      "end": 43.86
+    },
+    {
+      "text": "This device is called",
+      "start": 44.04,
+      "end": 45.29
+    },
+    {
+      "text": "a Stockbridge damper.",
+      "start": 45.29,
+      "end": 46.22
+    },
+    {
+      "text": "Next time you pass",
+      "start": 46.36,
+      "end": 47.6
+    },
+    {
+      "text": "a power line,",
+      "start": 47.6,
+      "end": 48.54
+    },
+    {
+      "text": "look for the dumbbells.",
+      "start": 48.54,
+      "end": 49.78
+    }
+  ]
+}

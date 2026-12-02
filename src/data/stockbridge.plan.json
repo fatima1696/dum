@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "stockbridge-damper",
+    "title": "Why some power lines carry dumbbells",
+    "family": "diorama",
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "durationSec": 50,
+    "plaque": "",
+    "tailSec": 0.4
+  },
+  "accents": [],
+  "scenes": [
+    { "id": "hook",     "component": "StockHook",     "from": 0, "to": 0, "sentences": [0, 1] },
+    { "id": "wind",     "component": "StockWind",     "from": 0, "to": 0, "sentences": [2, 5],   "xf": 0.35 },
+    { "id": "small",    "component": "StockSmall",    "from": 0, "to": 0, "sentences": [6, 7],   "xf": 0.35 },
+    { "id": "crack",    "component": "StockCrack",    "from": 0, "to": 0, "sentences": [8, 8],   "xf": 0.3 },
+    { "id": "clamped",  "component": "StockClamped",  "from": 0, "to": 0, "sentences": [9, 10],  "xf": 0.35 },
+    { "id": "question", "component": "StockQuestion", "from": 0, "to": 0, "sentences": [11, 11], "xf": 0.3 },
+    { "id": "damper",   "component": "StockDamper",   "from": 0, "to": 0, "sentences": [12, 16], "xf": 0.35 },
+    { "id": "today",    "component": "StockToday",    "from": 0, "to": 0, "sentences": [17, 17], "xf": 0.35 }
+  ],
+  "overlays": [
+    { "type": "pill",    "from": 0, "to": 0, "sentence": 2,  "offset": 0.3, "x": 0.5, "y": 0.2, "text": "Slow motion", "tone": "coral" },
+    { "type": "pill",    "from": 0, "to": 0, "sentence": 3,  "offset": 0.2, "x": 0.5, "y": 0.27, "text": "Vortex shedding", "tone": "blue" },
+    { "type": "counter", "from": 0, "to": 0, "sentence": 7,  "x": 0.5, "y": 0.17, "label": "Vibration cycles", "fromValue": 0, "toValue": 3000000 },
+    { "type": "pill",    "from": 0, "to": 0, "sentence": 15, "offset": 0.4, "x": 0.5, "y": 0.2, "text": "Heat", "tone": "orange" },
+    { "type": "pill",    "from": 0, "to": 0, "sentence": 16, "offset": 0.2, "x": 0.5, "y": 0.2, "text": "Stockbridge damper", "tone": "gold" }
+  ]
+}
